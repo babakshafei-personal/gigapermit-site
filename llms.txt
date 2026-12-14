@@ -1,0 +1,11 @@
+# GigaPermit
+
+> GigaPermit, a service of AquaNRG Consulting Inc. (Houston, Texas), runs environmental permitting for data centers and the on-site power generation that serves them: air permits, water permits, natural and cultural resource reviews, fatal-flaw site screening, and agency negotiation.
+
+## Guides
+- [Air permitting for data centers](https://gigapermit.ai/air-permitting-data-centers/): permit paths, PSD and Title V thresholds, generator and turbine standards, modeling, timelines.
+- [Water permitting for data centers](https://gigapermit.ai/water-permitting-data-centers/): supply, discharge, stormwater, Section 404 and 401, cooling design.
+- [Environmental permitting checklist for data centers](https://gigapermit.ai/environmental-permitting-data-centers/): every permit by track, triggers and sequencing.
+
+## Contact
+- [Contact form](https://gigapermit.ai/#contact)

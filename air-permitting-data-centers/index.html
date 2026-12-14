@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Permitting for Data Centers | GigaPermit</title>
+<meta name="description" content="How air permitting works for data centers: generator fleets, gas turbines and on-site power, PSD and Title V thresholds, modeling, timelines, and what gets permits challenged.">
+<link rel="canonical" href="https://gigapermit.ai/air-permitting-data-centers/">
+<meta name="theme-color" content="#1A0F3D">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GigaPermit">
+<meta property="og:url" content="https://gigapermit.ai/air-permitting-data-centers/">
+<meta property="og:title" content="Air Permitting for Data Centers | GigaPermit">
+<meta property="og:description" content="How air permitting works for data centers: generator fleets, gas turbines and on-site power, PSD and Title V thresholds, modeling, timelines, and what gets permits challenged.">
+<meta property="og:image" content="https://gigapermit.ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "GigaPermit",
+     "item": "https://gigapermit.ai/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Air permitting for data centers",
+     "item": "https://gigapermit.ai/air-permitting-data-centers/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Air permitting for data centers",
+   "description": "How air permitting works for data centers: generator fleets, gas turbines and on-site power, PSD and Title V thresholds, modeling, timelines, and what gets permits challenged.",
+   "url": "https://gigapermit.ai/air-permitting-data-centers/",
+   "mainEntityOfPage": "https://gigapermit.ai/air-permitting-data-centers/",
+   "image": "https://gigapermit.ai/og-image.png",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "author": {
+    "@type": "Organization",
+    "name": "GigaPermit",
+    "url": "https://gigapermit.ai/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "AquaNRG Consulting Inc.",
+    "url": "https://www.aquanrg.ai"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Air permitting for data centers",
+   "serviceType": "Air permitting for data centers",
+   "url": "https://gigapermit.ai/air-permitting-data-centers/",
+   "provider": {
+    "@type": "ProfessionalService",
+    "name": "GigaPermit",
+    "url": "https://gigapermit.ai/"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "Data center developers, power developers, lenders and investors"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do data centers need an air permit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Almost always. Backup generators, fire pumps, cooling towers and any on-site turbines or engines emit regulated pollutants, so the site needs an air authorization before construction begins. Small generator fleets may qualify for an exemption, permit by rule or general permit; large fleets and on-site power plants need a case-by-case construction permit and often a Title V operating permit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do emergency generators count toward air permit thresholds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Potential to emit is calculated for every engine on the site, normally at the maximum hours each could run unless the permit sets an enforceable limit. A campus with dozens of large diesel generators can exceed major source thresholds for nitrogen oxides on paper even if the engines rarely run."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a synthetic minor permit for a data center?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A synthetic minor permit keeps a site below major source thresholds by accepting enforceable limits, such as caps on generator operating hours or fuel use. It avoids PSD or nonattainment review, but the limits have to be practically enforceable and the site has to track and report against them. Caps set just under a threshold are a common target in permit challenges."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a data center with its own gas power plant need a PSD permit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In an attainment area, usually yes. A gas turbine or engine plant sized for a hyperscale campus will normally exceed the 250 ton per year major source threshold, or the 100 ton per year threshold that applies to listed categories such as large fossil-fuel-fired steam electric plants. PSD review brings a Best Available Control Technology analysis, air quality modeling and public notice."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a data center air permit take?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Exemptions, permits by rule and general permits can take days to weeks. State minor source permits commonly take several months. PSD and nonattainment permits for on-site power often take a year or more from a complete application, and longer if the permit is contested. Schedule depends heavily on the state and on how complete the application and modeling are at filing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can construction start before the air permit is issued?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a major source, federal rules bar beginning actual construction on the emitting equipment before the permit is issued. What site work is allowed earlier differs by state and has been changing, and some states offer at-risk or early construction provisions for minor sources. Check the rule for the specific state before moving equipment or pouring foundations."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <div class="brandrow">
+      <a class="brand" href="/" aria-label="GigaPermit home"><b>Giga<i>Permit</i><sup>™</sup></b></a>
+      <a class="by" href="https://www.aquanrg.ai" aria-label="by AquaNRG, visit aquanrg.ai"><span>by</span><img src="/aquanrg-logo-white.svg" alt="AquaNRG" width="100" height="24"></a>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a href="/air-permitting-data-centers/" aria-current="page">Air permitting</a>
+      <a href="/water-permitting-data-centers/">Water permitting</a>
+      <a href="/environmental-permitting-data-centers/">Permit checklist</a>
+      <a href="/#services">Services</a>
+      <a class="btn btn--amber" href="/#contact">Contact us</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band band--dark page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">GigaPermit</a><span aria-hidden="true">/</span><span>Air permitting for data centers</span></nav>
+    <h1 class="page-title">Air permitting for data centers</h1>
+    <p class="hero__sub">Every data center with backup generators or on-site power needs an air authorization before construction. Which one depends on potential emissions, local air quality, and how the campus is powered. This guide covers the permit paths, the thresholds, and where projects lose time.</p>
+    <div class="hero__cta"><a class="btn btn--amber" href="/#contact">Talk to our permitting team</a></div>
+    <p class="reviewed">Reviewed by the GigaPermit team at AquaNRG, December 2026</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap article">
+    <nav class="toc" aria-label="On this page"><b>On this page</b><a href="#why">Why data centers need air permits</a><a href="#which">Which air permit applies</a><a href="#federal">Federal equipment standards</a><a href="#onsite">On-site and behind-the-meter power</a><a href="#challenges">What gets permits challenged</a><a href="#process">How GigaPermit runs it</a><a href="#faq">Common questions</a><a href="#sources">Official sources</a></nav>
+    <div class="prose">
+
+      <h2 id="why">Why data centers need air permits</h2>
+      <p>A data center has no smokestack in the usual sense, but it has a lot of combustion equipment. Regulators count all of it together when they decide which permit the site needs.</p>
+      <ul class="list">
+        <li><b>Emergency generators.</b> Large campuses install dozens to hundreds of diesel or gas engines. Each one is a source of nitrogen oxides (NOx), carbon monoxide, particulate matter and volatile organic compounds.</li>
+        <li><b>On-site power.</b> Gas turbines and reciprocating engines that run as prime, bridging or behind-the-meter power operate for thousands of hours a year, so their annual emissions are far higher than a backup fleet.</li>
+        <li><b>Cooling towers.</b> Evaporative towers release particulate matter as drift, in proportion to circulation rate and dissolved solids.</li>
+        <li><b>Supporting equipment.</b> Fire pump engines, fuel storage tanks, auxiliary boilers and heaters, and ammonia storage for emission controls.</li>
+      </ul>
+      <p>The number that matters is <b>potential to emit</b>: what the equipment could release running at maximum capacity for every hour the permit allows. A generator fleet that runs a few hours a year can still be a major source on paper unless the permit limits its hours.</p>
+
+      <h2 id="which">Which air permit applies</h2>
+      <p>The permit path follows from three facts: potential to emit, whether the area meets federal air quality standards, and how the site is powered.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table><thead><tr><th scope="col">Permit path</th><th scope="col">When it applies</th><th scope="col">What it involves</th></tr></thead><tbody><tr><th scope="row">Exemption, permit by rule or general permit</th><td>Small generator fleets under the state's thresholds</td><td>Fastest route. Fixed conditions, registration or notification, little or no agency negotiation.</td></tr><tr><th scope="row">Minor source construction permit</th><td>Potential to emit above exemption levels but below major source thresholds</td><td>State review of emissions and controls. Some states require dispersion modeling.</td></tr><tr><th scope="row">Synthetic minor permit</th><td>Uncapped emissions would be major, but enforceable limits on hours or fuel keep the site below the threshold</td><td>Limits must be practically enforceable, with monitoring and recordkeeping to prove compliance.</td></tr><tr><th scope="row">PSD permit (attainment areas)</th><td>Major source: 250 tons per year of a regulated pollutant, or 100 tons per year for listed categories such as fossil-fuel-fired steam electric plants above 250 MMBtu per hour</td><td>Best Available Control Technology (BACT), air quality modeling against national standards and increments, review of nearby Class I areas, public notice and comment.</td></tr><tr><th scope="row">Nonattainment New Source Review</th><td>Major source in an area that does not meet a national standard. For ozone precursors the threshold falls from 100 to 50, 25 or 10 tons per year as the area's classification worsens</td><td>Lowest Achievable Emission Rate (LAER) and emission offsets, which can be scarce and expensive.</td></tr><tr><th scope="row">Title V operating permit</th><td>Major sources, generally 100 tons per year or more of a criteria pollutant, lower in some nonattainment areas, or major for hazardous air pollutants</td><td>One operating permit that gathers every requirement, with periodic deviation reports and an annual compliance certification.</td></tr></tbody></table></div>
+
+      <h2 id="federal">Federal standards for the equipment</h2>
+      <p>Separately from the permit, EPA rules set emission standards for the equipment itself. The ones that come up on almost every data center project:</p>
+      <ul class="list">
+        <li><b>NSPS Subpart IIII</b> for diesel (compression ignition) engines and <b>Subpart JJJJ</b> for spark ignition gas engines.</li>
+        <li><b>NESHAP Subpart ZZZZ</b> for reciprocating engines.</li>
+        <li><b>NSPS Subparts KKKK and KKKKa</b> for stationary combustion turbines, and <b>NESHAP Subpart YYYY</b> for turbines at major sources of hazardous air pollutants.</li>
+      </ul>
+      <p>The emergency engine category carries a catch. Federal engine rules cap maintenance and readiness testing at 100 hours a year, and running engines for demand response or to earn revenue is generally not emergency use. An engine that loses emergency status has to meet tighter standards, which can mean added controls. If the operating plan includes anything beyond true outages and testing, settle that before the permit is written.</p>
+
+      <h2 id="onsite">What changes with on-site and behind-the-meter power</h2>
+      <p>Once a campus builds its own generation, air permitting stops being a generator registration and becomes a power plant permit. Several questions decide the schedule:</p>
+      <ul class="list">
+        <li><b>One source or two.</b> If the data center and the power plant are adjacent and under common control, regulators treat them as a single source. The generators and the turbines are then added together.</li>
+        <li><b>Simple or combined cycle.</b> Plants with heat recovery steam generators usually fall in a listed category with the lower 100 ton per year threshold.</li>
+        <li><b>Controls.</b> Selective catalytic reduction and oxidation catalysts are the usual BACT outcome for large gas turbines. That choice affects equipment selection, layout and ammonia storage.</li>
+        <li><b>Startup and shutdown.</b> Emissions during starts can exceed normal hourly limits. They have to be permitted and modeled, and a redundancy philosophy with many units cycling raises them.</li>
+        <li><b>Modeling.</b> The 1-hour nitrogen dioxide and fine particulate (PM2.5) standards are the hardest to demonstrate. Stack height, stack location and fence line often change because of the modeling.</li>
+        <li><b>Temporary and bridging units.</b> Mobile turbines and engines brought in ahead of permanent power need their own authorization and count toward the site total.</li>
+      </ul>
+
+      <h2 id="challenges">What gets data center air permits challenged</h2>
+      <p>Most recent disputes over data center power permits have been about applicability rather than control technology. Recurring issues are annual caps set just under a major source threshold, emergency engine hours left out of the total, one campus divided into several minor permits, and modeling of 1-hour nitrogen dioxide and PM2.5.</p>
+      <div class="callout"><p><b>What this means for a project.</b> Decide the applicability position early, document the numbers behind it, and write the application expecting that someone outside the agency will read it closely. A permit that survives comment and hearing is worth more to a lender than one issued a month sooner.</p></div>
+
+      <h2 id="process">How GigaPermit runs air permitting</h2>
+      <p>We start with a <a href="/#top">fatal-flaw screen</a> of attainment status, nearby Class I areas and available emission offsets, then calculate potential to emit for every operating scenario. From that we set the permit path, run the control technology review and dispersion modeling, file the application, and handle agency questions, public comment and <a href="/#services">permit negotiation</a>. Air sits in the same <a href="/#matrix">permitting matrix</a> as <a href="/water-permitting-data-centers/">water permits</a> and the rest of the <a href="/environmental-permitting-data-centers/">environmental permit list</a>, so one track does not delay another.</p>
+
+      <h2 id="faq">Common questions</h2>
+      <div class="faq"><details><summary>Do data centers need an air permit?</summary><p>Almost always. Backup generators, fire pumps, cooling towers and any on-site turbines or engines emit regulated pollutants, so the site needs an air authorization before construction begins. Small generator fleets may qualify for an exemption, permit by rule or general permit; large fleets and on-site power plants need a case-by-case construction permit and often a Title V operating permit.</p></details><details><summary>Do emergency generators count toward air permit thresholds?</summary><p>Yes. Potential to emit is calculated for every engine on the site, normally at the maximum hours each could run unless the permit sets an enforceable limit. A campus with dozens of large diesel generators can exceed major source thresholds for nitrogen oxides on paper even if the engines rarely run.</p></details><details><summary>What is a synthetic minor permit for a data center?</summary><p>A synthetic minor permit keeps a site below major source thresholds by accepting enforceable limits, such as caps on generator operating hours or fuel use. It avoids PSD or nonattainment review, but the limits have to be practically enforceable and the site has to track and report against them. Caps set just under a threshold are a common target in permit challenges.</p></details><details><summary>Does a data center with its own gas power plant need a PSD permit?</summary><p>In an attainment area, usually yes. A gas turbine or engine plant sized for a hyperscale campus will normally exceed the 250 ton per year major source threshold, or the 100 ton per year threshold that applies to listed categories such as large fossil-fuel-fired steam electric plants. PSD review brings a Best Available Control Technology analysis, air quality modeling and public notice.</p></details><details><summary>How long does a data center air permit take?</summary><p>Exemptions, permits by rule and general permits can take days to weeks. State minor source permits commonly take several months. PSD and nonattainment permits for on-site power often take a year or more from a complete application, and longer if the permit is contested. Schedule depends heavily on the state and on how complete the application and modeling are at filing.</p></details><details><summary>Can construction start before the air permit is issued?</summary><p>For a major source, federal rules bar beginning actual construction on the emitting equipment before the permit is issued. What site work is allowed earlier differs by state and has been changing, and some states offer at-risk or early construction provisions for minor sources. Check the rule for the specific state before moving equipment or pouring foundations.</p></details></div>
+      <h2 id="sources">Official sources</h2>
+      <ul class="list"><li><a href="https://www.epa.gov/node/297395" rel="noopener">EPA: Clean Air Act Resources for Data Centers</a></li></ul>
+      <p class="fine">This page is general information for project teams, not legal or engineering advice. Thresholds, forms and agency practice differ by state and change often; confirm current requirements with the permitting authority for your site.</p>
+    </div>
+  </div>
+</section>
+<section class="band band--white">
+  <div class="wrap">
+    <h2>Related guides</h2>
+    <div class="related"><article class="card"><p class="tag">Water permitting</p><h3>Water permitting for data centers</h3><p>Supply, discharge, stormwater and wetlands permits, and how cooling design drives them.</p><a class="more" href="/water-permitting-data-centers/">Read the guide</a></article><article class="card"><p class="tag">Environmental permitting checklist</p><h3>Environmental permitting checklist for data centers</h3><p>Every permit a campus needs, by track, with triggers and sequencing.</p><a class="more" href="/environmental-permitting-data-centers/">Read the guide</a></article></div>
+  </div>
+</section>
+<section class="band band--dark cta-band">
+  <div class="wrap">
+    <h2>Have a site or a permit question?</h2>
+    <p class="lede">Tell us the location, the load and how the campus is powered. We reply with the permits it needs and what could stop it.</p>
+    <div class="hero__cta"><a class="btn btn--amber" href="/#contact">Talk to our permitting team</a><a class="btn btn--ghost" href="/#matrix">See a sample permitting matrix</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="foot-links"><a href="/air-permitting-data-centers/">Air permitting for data centers</a><a href="/water-permitting-data-centers/">Water permitting for data centers</a><a href="/environmental-permitting-data-centers/">Environmental permitting checklist for data centers</a><a href="/#contact">Contact</a><a href="https://www.aquanrg.ai">AquaNRG</a><a href="https://www.ccus.ai">CCUS.ai by AquaNRG</a></span>
+    <span class="foot-brand"><a href="https://www.aquanrg.ai" aria-label="AquaNRG website"><img src="/aquanrg-logo-white.svg" alt="AquaNRG" width="92" height="22"></a><span>© 2026 AquaNRG Consulting Inc. GigaPermit™ is a service of <a href="https://www.aquanrg.ai">AquaNRG</a>.</span></span>
+    <span>24 Greenway Plaza, Suite 1800, Houston, Texas 77046</span>
+  </div>
+</footer>
+</body>
+</html>
